@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 500,
+    "width": 3000,
+    "height": 4000,
+    "isRotated": false,
+    "originalWidth": 4000,
+    "originalHeight": 4000
+  },
+  "imagePath": "image-targets/pigeon_o_luminance.png",
+  "metadata": null,
+  "name": "pigeon_o",
+  "resources": {
+    "originalImage": "pigeon_o_original.png",
+    "croppedImage": "pigeon_o_cropped.png",
+    "thumbnailImage": "pigeon_o_thumbnail.png",
+    "luminanceImage": "pigeon_o_luminance.png"
+  },
+  "created": 1797179402632,
+  "updated": 1797179402632
+}
